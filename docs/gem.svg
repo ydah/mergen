@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>mergen</title>
-  <path fill="#a6213e" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#d83b7f" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#7b181c" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#d12961" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M40 31v9M26 47v-7h28v7M35 22h10v9H35z M21 47h10v9H21z M49 47h10v9H49z" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>mergen — Two class definitions and a shared parent</title>
+  <path stroke="#476487" stroke-width="6" fill="none" d="M23 66V47H77V66M50 47V35"/>
+  <rect fill="#7451DC" x="32" y="6" width="36" height="28" rx="4"/><path stroke="#FFFFFF" stroke-width="3" fill="none" d="M37 16h26M37 24h12"/>
+  <rect fill="#158E99" x="5" y="62" width="36" height="28" rx="4"/><path stroke="#FFFFFF" stroke-width="3" fill="none" d="M10 72h26M10 80h12"/>
+  <rect fill="#158E99" x="59" y="62" width="36" height="28" rx="4"/><path stroke="#FFFFFF" stroke-width="3" fill="none" d="M64 72h26M64 80h12"/>
 </svg>
